@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relationship Perspectives</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+
+        .table-container {
+            overflow-x: auto;
+            margin-bottom: 40px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #3498db;
+            color: white;
+            font-weight: bold;
+        }
+
+        tr:hover {
+            background-color: #f9f9f9;
+        }
+
+        .clickable {
+            cursor: pointer;
+            transition: all 0.3s ease;
+            padding: 10px;
+            display: inline-block;
+            border-radius: 5px;
+        }
+
+        .clickable:hover {
+            transform: scale(1.05);
+        }
+
+        .image-cell img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            transition: filter 2s ease, box-shadow 2s ease;
+        }
+
+        /* Visual Effects */
+        .glow-effect {
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+        }
+
+        .color-shift {
+            filter: hue-rotate(90deg) saturate(1.5);
+        }
+
+        .voice-active {
+            background-color: #e74c3c;
+            color: white;
+            animation: pulse 1s infinite alternate;
+        }
+
+        @keyframes pulse {
+            from { opacity: 0.7; }
+            to { opacity: 1; }
+        }
+
+        .audio-controls {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        button {
+            background-color: #27ae60;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 5px;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #229954;
+        }
+
+        .status-indicator {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            margin-right: 8px;
+        }
+
+        .active { background-color: #e74c3c; }
+        .inactive { background-color: #bdc3c7; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Relationship Perspectives & Experiences</h1>
+        
+        <div class="table-container">
+            <table id="relationshipTable">
+                <thead>
+                    <tr>
+                        <th>Perspective</th>
+                        <th>Description</th>
+                        <th>Visual Representation</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="clickable" data-type="text">Monogamy Trauma</span></td>
+                        <td><span class="clickable" data-type="text">Past failures in traditional relationships causing pain and isolation fears.</span></td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/monogamy-trauma/300/200.jpg" alt="Monogamy Trauma" class="clickable" data-type="image"></td>
+                        <td><span class="status-indicator inactive"></span>Red Flag</td>
+                    </tr>
+                    <tr>
+                        <td><span class="clickable" data-type="text">Polygamy Solution</span></td>
+                        <td><span class="clickable" data-type="text">Multiple partners provide security and reduce dependency on single individuals.</span></td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/polygamy-solution/300/200.jpg" alt="Polygamy Solution" class="clickable" data-type="image"></td>
+                        <td><span class="status-indicator active"></span>Green Flag</td>
+                    </tr>
+                    <tr>
+                        <td><span class="clickable" data-type="text">Ex-Partners Anger</span></td>
+                        <td><span class="clickable" data-type="text">Resentment toward previous partners who cheated or moved on quickly.</span></td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/ex-partners-anger/300/200.jpg" alt="Ex-Partners Anger" class="clickable" data-type="image"></td>
+                        <td><span class="status-indicator inactive"></span>Red Flag</td>
+                    </tr>
+                    <tr>
+                        <td><span class="clickable" data-type="text">Avoiding Red Flags</span></td>
+                        <td><span class="clickable" data-type="text">Rejecting traditional relationship patterns due to past hurts.</span></td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/avoiding-red-flags/300/200.jpg" alt="Avoiding Red Flags" class="clickable" data-type="image"></td>
+                        <td><span class="status-indicator active"></span>Green Flag</td>
+                    </tr>
+                    <tr>
+                        <td><span class="clickable" data-type="text">Heart & Mind Protection</span></td>
+                        <td><span class="clickable" data-type="text">Using multiple relationships as emotional shield against future pain.</span></td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/protection/300/200.jpg" alt="Protection Strategy" class="clickable" data-type="image"></td>
+                        <td><span class="status-indicator active"></span>Green Flag</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="audio-controls">
+            <button id="startAudio">Start Narration</button>
+            <button id="stopAudio">Stop Narration</button>
+            <div id="audioStatus">Audio Status: Inactive</div>
+        </div>
+    </div>
+
+    <script>
+        // Audio Synthesis Setup
+        const synth = window.speechSynthesis;
+        let currentUtterance = null;
+
+        // Text-to-Speech function
+        function speakText(text) {
+            if (synth.speaking) {
+                synth.cancel();
+            }
+            
+            currentUtterance = new SpeechSynthesisUtterance(text);
+            currentUtterance.rate = 0.9;
+            currentUtterance.pitch = 1;
+            currentUtterance.volume = 1;
+            
+            synth.speak(currentUtterance);
+        }
+
+        // Visual Effect Functions
+        function applyEffects(element) {
+            // Apply glow effect
+            element.classList.add('glow-effect');
+            
+            // Change colors repeatedly
+            let hueShift = 0;
+            const interval = setInterval(() => {
+                element.style.filter = `hue-rotate(${hueShift}deg) saturate(1.5)`;
+                hueShift += 45;
+                
+                if (!element.classList.contains('glow-effect')) {
+                    clearInterval(interval);
+                }
+            }, 500);
+            
+            // Remove effects after 5 seconds
+            setTimeout(() => {
+                element.classList.remove('glow-effect');
+                element.style.filter = '';
+                clearInterval(interval);
+            }, 5000);
+        }
+
+        // Event Listeners
+        document.addEventListener('DOMContentLoaded', () => {
+            const clickableElements = document.querySelectorAll('.clickable');
+            const startButton = document.getElementById('startAudio');
+            const stopButton = document.getElementById('stopAudio');
+            const statusIndicator = document.getElementById('audioStatus');
+
+            // Click event for all clickable elements
+            clickableElements.forEach(element => {
+                element.addEventListener('click', () => {
+                    const type = element.getAttribute('data-type');
+                    
+                    if (type === 'text') {
+                        const text = element.textContent.trim();
+                        speakText(text);
+                        
+                        // Add voice-active class to clicked element
+                        element.classList.add('voice-active');
+                        setTimeout(() => element.classList.remove('voice-active'), 2000);
+                    } else if (type === 'image') {
+                        applyEffects(element);
+                    }
+                });
+            });
+
+            // Audio control buttons
+            startButton.addEventListener('click', () => {
+                const tableData = Array.from(document.querySelectorAll('#relationshipTable tbody tr')).map(row => {
+                    return Array.from(row.children).slice(0, 2).map(cell => cell.textContent.trim()).join(' ');
+                }).join(' ');
+
+                speakText(tableData);
+                statusIndicator.innerHTML = '<span class="status-indicator active"></span>Audio Status: Active';
+            });
+
+            stopButton.addEventListener('click', () => {
+                if (synth.speaking) {
+                    synth.cancel();
+                }
+                statusIndicator.innerHTML = '<span class="status-indicator inactive"></span>Audio Status: Inactive';
+            });
+
+            // Update status when speech ends
+            synth.onend = () => {
+                statusIndicator.innerHTML = '<span class="status-indicator inactive"></span>Audio Status: Completed';
+            };
+        });
+    </script>
+</body>
+</html>
